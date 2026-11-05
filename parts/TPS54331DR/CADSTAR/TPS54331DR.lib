@@ -1,0 +1,16 @@
+.TPS54331DR :1 ;Texas Instruments TPS54331DR, Step Down DC-DC Converter, 3A, Adjustable, 0.8  25 V, 8-Pin SOIC
+SOIC127P600X175-8N
+*STM IC
+*NGS
+*PLB 1="BOOT" 2="VIN" 3="EN" 4="SS" 5="VSENSE" 6="COMP" 7="GND" 8="PH"
+*MXP 8
+*DFN TPS54331DR
+~!Mouser Part Number (595-TPS54331DR)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS54331DR?qs=QyYHynRG50rsSYcB%2Ftz4Yw%3D%3D)
+~!Manufacturer_Name (Texas Instruments)
+~!Manufacturer_Part_Number (TPS54331DR)
+~!Link Datasheet (http://www.ti.com/lit/gpn/tps54331)
+~!Height (1.75mm)
+~!3D_Model (TPS54331DR)
+TPS54331DR
+1.1!U 2.1!U 3.1!U 4.1!U 8.1!U 7.1!U 6.1!U 5.1!U 
